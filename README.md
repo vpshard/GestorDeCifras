@@ -8,7 +8,7 @@ Suplemento nativo para **Microsoft PowerPoint** desenvolvido em C#/.NET (VSTO) p
 
 Clique abaixo para baixar a versão mais recente do instalador para Microsoft PowerPoint (2013, 2016, 2019, 2021 e Microsoft 365):
 
-* 👉 **[Baixar Gestor de Cifras e Repertórios (Setup_GestorDeCifras.exe)]([https://github.com/SEU-USUARIO/SEU-REPOSITORIO/releases/latest/download/Setup_GestorDeCifras.exe](https://github.com/vpshard/GestorDeCifras/releases/download/v3.1.1/Setup_GestorDeCifras.exe))**
+* 👉 **[Baixar Gestor de Cifras e Repertórios (Setup_GestorDeCifras.exe)](https://github.com/vpshard/GestorDeCifras/releases/download/v3.1.1/Setup_GestorDeCifras.exe)**
 * 🌐 **Portal Oficial & Histórico Completo:** [vpshard.blogspot.com](https://vpshard.blogspot.com/)
 
 ---
