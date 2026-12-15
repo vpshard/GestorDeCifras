@@ -2,8 +2,7 @@
 
 Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento de cifras, organização de repertórios e projeção ao vivo em missas, cultos, grupos de oração e ensaios.
 
-[![Baixar Instalador](https://img.shields.io/badge/Download-Instalador%20Windows%20(v3.1.2)-10b981?style=for-the-badge&logo=windows)](https://github.com/vpshard/GestorDeCifras/releases/latest/download/Setup_GestorDeCifras.exe)
-[![Versão](https://img.shields.io/github/v/release/vpshard/GestorDeCifras?style=for-the-badge&color=2563eb&label=Vers%C3%A3o)](https://github.com/vpshard/GestorDeCifras/releases)
+[![Baixar Instalador](https://img.shields.io/github/v/release/vpshard/GestorDeCifras?label=Download%20Instalador%20Windows&color=10b981&style=for-the-badge&logo=windows)](https://github.com/vpshard/GestorDeCifras/releases/latest/download/Setup_GestorDeCifras.exe)
 
 ---
 
