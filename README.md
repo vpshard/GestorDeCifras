@@ -1,6 +1,6 @@
 # 🎸 Gestor de Cifras e Repertórios — Suplemento para PowerPoint (VSTO)
 
-Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento de cifras, organização de repertórios e projeção ao vivo em missas, cultos, grupos de oração e ensaios.
+Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento de cifras, organização de repertórios e projeção ao vivo em missas, grupos de oração e ensaios.
 
 [![Baixar Instalador](https://img.shields.io/github/v/release/vpshard/GestorDeCifras?label=Download%20Instalador%20Windows&color=10b981&style=for-the-badge&logo=windows)](https://github.com/vpshard/GestorDeCifras/releases/latest/download/Setup_GestorDeCifras.exe)
 
