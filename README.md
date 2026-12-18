@@ -13,6 +13,7 @@ Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento d
   * **Capo:** Insere a etiqueta visual (`CAPO 1ª (G#)`) e recalcula automaticamente o **Tom Real** ao subir ou descer casas, sem alterar os acordes escritos no slide.
   * **Transpose:** Indica a transposição eletrônica (`TRANSPOSE +1 (G#)`) com cálculo automático do **Tom Real**.
 * **Formatação Automática e Colunas:** Padroniza fontes, cores de acordes/refrão e espaçamentos com um clique (`⚡ Tudo`), além de dividir músicas extensas em colunas lado a lado (`▥ Colunas`).
+* **Importador de PDF Seletivo (`📄 Importar PDF`):** Extrai cifras e letras diretamente de arquivos PDF escolhendo apenas as páginas desejadas (ex.: `7`, `7-8`, `2, 5-6`), com preservação do alinhamento horizontal dos acordes, pré-visualização editável e opção de importar **tudo no mesmo slide (1 música)** ou **1 página por slide (várias músicas)**.
 * **Importação Direta da Web e QR Code:** Baixa cifras diretamente de URLs já formatadas para o slide e gera QR Codes de áudio/vídeo em áreas livres da tela.
 * **Gerenciador Completo de Repertórios:** Cria, duplica, ordena (arrastar e soltar) e projeta repertórios inteiros em tela cheia sem precisar duplicar slides na apresentação.
 * **Exportação Multiplataforma (PC e Celular):**
@@ -25,14 +26,14 @@ Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento d
 ## 📸 Conheça a Interface
 
 ### 1. Aba Exclusiva na Faixa de Opções (Ribbon)
-Acesso completo a todas as ferramentas de criação, importação, transposição, formatação visual e configurações diretamente no menu do PowerPoint.
+Acesso completo a todas as ferramentas de criação, importação (Web e PDF), transposição, formatação visual e configurações diretamente no menu do PowerPoint.
 
 ![Aba do Gestor de Cifras na Ribbon do PowerPoint](docs/images/aba_ribbon.png)
 
 ---
 
 ### 2. Barra Flutuante de Edição Rápida
-Barra compacta e alinhada em grade com cores funcionais para edição ágil durante o ensaio: `Tom +1/-1`, `Capo`, `Transpose`, `Refrão`, `Quebrar/Juntar linhas`, `Colunas`, `Cores` e `Tudo (Slide Atual)`.
+Barra compacta e responsiva (com ajuste automático para diferentes monitores e escalas de DPI) organizada com cores funcionais para edição ágil durante o ensaio: `Tom +1/-1`, `Capo`, `Transpose`, `Refrão`, `Quebrar/Juntar linhas`, `Colunas`, `Cores`, `Tudo (Slide Atual)`, `Importar Web` e `Importar PDF`.
 
 ![Barra Flutuante de Edição Rápida](docs/images/barra_edicao.png)
 
@@ -70,4 +71,10 @@ Defina fontes, tamanhos, cores de acordes, título, refrão, fundo dos slides e 
 
 ## 🔄 Atualizações Automáticas
 
-O suplemento verifica novas versões automaticamente pela tela **Sobre** (`Gestor de Cifras > Sobre > Verificar Atualizações`), baixando e instalando as novidades diretamente pelo GitHub Releases.
+O suplemento verifica novas versões automaticamente na inicialização e pela tela **Sobre** (`Gestor de Cifras > Sobre`), consultando diretamente a API oficial de Releases do GitHub para baixar e instalar as novidades com poucos cliques.
+
+---
+
+## 📋 Histórico de Versões (Última Release)
+
+* **v3.3.0:** Adicionado o **Importador de PDF** (com seleção de páginas, prévia editável e modo slide único ou 1 página por slide), refatoração da **Barra Flutuante** com ajuste automático de DPI e correção da verificação automática de atualizações via API do GitHub.
