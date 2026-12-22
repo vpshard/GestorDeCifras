@@ -12,7 +12,8 @@ Este guia reúne o passo a passo prático para criar, importar, organizar e proj
 4. [Organização de Repertórios e Painel Lateral](#4-organização-de-repertórios-e-painel-lateral)
 5. [Recursos ao Vivo (Tema Claro/Escuro e Dicionário de Acordes)](#5-recursos-ao-vivo-tema-claroescuro-e-dicionário-de-acordes)
 6. [Exportação (PC, Celular, ChordPro e WhatsApp)](#6-exportação-pc-celular-chordpro-e-whatsapp)
-7. [Configurações e Atualizações](#7-configurações-e-atualizações)
+7. [Configurações de Exibição e Cores (Temas Personalizáveis)](#7-configurações-de-exibição-e-cores-temas-personalizáveis)
+8. [Configurações e Atualizações](#8-configurações-e-atualizações)
 
 ---
 
@@ -102,7 +103,30 @@ A partir do **Gerenciador de Repertórios**, você pode exportar o repertório c
 
 ---
 
-## 7. Configurações e Atualizações
+## 7. Configurações de Exibição e Cores (Temas Personalizáveis)
+
+O suplemento permite personalizar independentemente as cores do **Tema Escuro** e do **Tema Claro** para cada arquivo `.pptx`. Todas as preferências ficam salvas nas propriedades do próprio documento.
+
+1. Clique em **Configurações** na faixa de opções (ou na Barra Flutuante).
+2. Escolha qual tema deseja editar clicando em **Tema Escuro** ou **Tema Claro**.
+   - As cores padrão do **Tema Escuro** usam fundo carvão `(15, 15, 15)` para evitar o ofuscamento do preto absoluto em ambientes com pouca luz.
+   - As cores padrão do **Tema Claro** usam fundo branco `(255, 255, 255)` e letras em preto `(0, 0, 0)` para máximo contraste em ambientes iluminados.
+3. Clique nos quadrados coloridos para ajustar **Cifras**, **Letra Comum**, **Refrão**, **Cabeçalho** e **Cor de Fundo**.
+   - As alterações são sincronizadas imediatamente em memória ao alternar entre os temas na janela.
+   - O botão **Restaurar Padrão** volta às cores originais de fábrica **apenas do tema selecionado**, preservando a personalização do outro tema.
+4. Escolha a ação desejada na barra inferior:
+   - **Salvar Padrão:** grava as fontes e ambas as paletas na apresentação **sem fechar a janela**, exibindo a confirmação `"✓ Salvo!"`.
+   - **Salvar e Aplicar no Slide Atual:** salva as configurações e formata completamente (fontes + cores) o slide selecionado.
+   - **Aplicar em Todos os Slides:** solicita confirmação e aplica as cores do tema ativo em toda a apresentação de uma vez (com indicador de espera `WaitCursor`).
+
+**Importante:** Ao alterar as cores de um tema, clique em **Aplicar em Todos os Slides** pelo menos uma vez para que os slides existentes passem a usar a nova paleta. Depois disso, o botão **Tema Claro / Escuro** fará a troca instantânea respeitando suas cores personalizadas.
+
+**Proteção contra Perda de Configurações**
+- Se você fechar a janela de **Configurações** com alterações não salvas, o suplemento perguntará se deseja **Salvar**, **Descartar** ou **Cancelar**.
+- Ao salvar configurações na apresentação, o arquivo `.pptx` é marcado como modificado e, ao fechar a janela, o suplemento pode lembrá-lo de **salvar o arquivo PowerPoint em disco** para tornar as paletas permanentes.
+
+
+## 8. Configurações e Atualizações
 
 * **Configurações:** personalize fontes, tamanhos, cores (com presets prontos de **Tema Escuro** e **Tema Claro**) e identificador de refrão. As definições ficam salvas dentro da própria apresentação.
 * **Atualizações Automáticas:** o suplemento verifica novas versões na inicialização e em **`Gestor de Cifras > Sobre`**, consultando diretamente as Releases oficiais do GitHub.
