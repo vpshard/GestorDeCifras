@@ -12,49 +12,54 @@ Transforme o Microsoft PowerPoint em uma estação completa para gerenciamento d
 * **Capotraste (Violão) e Transpose (Teclado):**
   * **Capo:** Insere a etiqueta visual (`CAPO 1ª (G#)`) e recalcula automaticamente o **Tom Real** ao subir ou descer casas, sem alterar os acordes escritos no slide.
   * **Transpose:** Indica a transposição eletrônica (`TRANSPOSE +1 (G#)`) com cálculo automático do **Tom Real**.
+* **Ajuste Rápido de Contraste (Tema Claro / Escuro):** Alternância em um clique entre **Tema Escuro** (palcos e ambientes com pouca luz) e **Tema Claro** (ambientes muito iluminados) em todos os slides da apresentação, salvando o tema ativo diretamente nas propriedades do arquivo `.pptx`.
+* **Dicionário Rápido de Acordes (Pop-up):** Exibe instantaneamente o diagrama de montagem para **Violão/Guitarra** (com múltiplas posições pelo Sistema CAGED e navegação `◀ / ▶`) e as notas no **Teclado**, com suporte a pestanas, acordes diminutos/meio-diminutos (`°`, `º`, `dim7`, `Ø`, `m7(b5)`) e leitura automática do acorde selecionado no slide.
 * **Formatação Automática e Colunas:** Padroniza fontes, cores de acordes/refrão e espaçamentos com um clique (`⚡ Tudo`), além de dividir músicas extensas em colunas lado a lado (`▥ Colunas`).
+* **Importação e Exportação ChordPro (`.cho`, `.chordpro`, `.pro`, `.crd` e `.txt`):**
+  * **Importação múltipla:** Separa automaticamente várias músicas de um mesmo arquivo pelas diretivas `{new_song}` / `{ns}` (1 música = 1 slide), reconhecendo `{title:}`, `{artist:}`, `{key:}`, `{capo:}` e refrões (`{soc}`/`{eoc}`).
+  * **Exportação fiel:** Converte repertórios ou slides individuais para o padrão universal ChordPro usando alinhamento visual pelas coordenadas reais do PowerPoint (`BoundLeft`/`BoundWidth`).
 * **Importador de PDF Seletivo (`📄 Importar PDF`):** Extrai cifras e letras diretamente de arquivos PDF escolhendo apenas as páginas desejadas (ex.: `7`, `7-8`, `2, 5-6`), com preservação do alinhamento horizontal dos acordes, pré-visualização editável e opção de importar **tudo no mesmo slide (1 música)** ou **1 página por slide (várias músicas)**.
 * **Importação Direta da Web e QR Code:** Baixa cifras diretamente de URLs já formatadas para o slide e gera QR Codes de áudio/vídeo em áreas livres da tela.
 * **Gerenciador Completo de Repertórios:** Cria, duplica, ordena (arrastar e soltar) e projeta repertórios inteiros em tela cheia sem precisar duplicar slides na apresentação.
 * **Exportação Multiplataforma (PC e Celular):**
   * **PC / Projeção (`.PDF` e `.PPTX`):** Exporta o repertório completo (`Letra e Cifra`) ou limpo (`Somente Letra`) mantendo o layout horizontal original.
   * **Celular / Smartphone (`.PDF` Vertical):** Gera um PDF em formato retrato (`9:16`) com fonte grande e somente a letra, ideal para distribuir aos cantores e assembleia via WhatsApp.
-  * **WhatsApp (`.TXT`):** Gera a lista numerada do repertório pronta para compartilhar.
+  * **ChordPro (`.CHO`) e WhatsApp (`.TXT`):** Exporta cifras no formato aberto ChordPro ou gera a lista numerada do repertório pronta para compartilhar.
 
 ---
 
 ## 📸 Conheça a Interface
 
 ### 1. Aba Exclusiva na Faixa de Opções (Ribbon)
-Acesso completo a todas as ferramentas de criação, importação (Web e PDF), transposição, formatação visual e configurações diretamente no menu do PowerPoint.
+Acesso completo a todas as ferramentas de criação, importação (Web, PDF e ChordPro), Dicionário de Acordes, Tema Claro/Escuro, transposição, formatação visual e configurações diretamente no menu do PowerPoint.
 
 ![Aba do Gestor de Cifras na Ribbon do PowerPoint](docs/images/aba_ribbon.png)
 
 ---
 
 ### 2. Barra Flutuante de Edição Rápida
-Barra compacta e responsiva (com ajuste automático para diferentes monitores e escalas de DPI) organizada com cores funcionais para edição ágil durante o ensaio: `Tom +1/-1`, `Capo`, `Transpose`, `Refrão`, `Quebrar/Juntar linhas`, `Colunas`, `Cores`, `Tudo (Slide Atual)`, `Importar Web` e `Importar PDF`.
+Barra compacta e responsiva (com ajuste automático para diferentes monitores e escalas de DPI) organizada com cores funcionais para edição ágil durante o ensaio: `Tom +1/-1`, `Capo`, `Transpose`, `Refrão`, `Quebrar/Juntar linhas`, `Colunas`, `Cores`, `Tudo (Slide Atual)`, `Tema`, `Acorde`, `ChordPro / TXT`, `Importar Web` e `Importar PDF`.
 
 ![Barra Flutuante de Edição Rápida](docs/images/barra_edicao.png)
 
 ---
 
 ### 3. Painel Lateral Integrado
-Permite navegar entre repertórios, buscar músicas e iniciar a projeção sem sair da tela de edição do PowerPoint.
+Permite navegar entre repertórios, buscar músicas no acervo (com botão de alternância **`SL`** ordem dos slides / **`AZ`** ordem alfabética natural) e iniciar a projeção sem sair da tela de edição do PowerPoint.
 
 ![Painel Lateral Integrado](docs/images/painel_lateral.png)
 
 ---
 
 ### 4. Gerenciador de Repertórios e Exportação
-Organize o acervo geral (busca instantânea por número do slide, título ou trecho da letra), monte repertórios por arrastar e soltar e exporte para **PDF (PC ou Celular)**, **PPTX** ou **TXT**.
+Organize o acervo geral (busca instantânea por número do slide, título ou trecho da letra), monte repertórios por arrastar e soltar e exporte para **PDF (PC ou Celular)**, **PPTX**, **ChordPro (`.CHO`)** ou **TXT**.
 
 ![Gerenciador de Repertórios](docs/images/gerenciador.png)
 
 ---
 
 ### 5. Configurações Personalizáveis
-Defina fontes, tamanhos, cores de acordes, título, refrão, fundo dos slides e dimensões padrão da apresentação.
+Defina fontes, tamanhos, cores de acordes, título, refrão, fundo dos slides (com presets prontos de **Tema Escuro** e **Tema Claro**) e dimensões padrão da apresentação.
 
 ![Tela de Configurações](docs/images/configuracoes.png)
 
@@ -75,6 +80,7 @@ O suplemento verifica novas versões automaticamente na inicialização e pela t
 
 ---
 
-## 📋 Histórico de Versões (Última Release)
+## 📋 Histórico de Versões (Últimas Releases)
 
+* **v3.4.0:** Adicionado suporte completo a **ChordPro** (importação múltipla via `{new_song}`/`{ns}` e exportação com alinhamento visual `BoundLeft`), **Dicionário Rápido de Acordes** em pop-up (Violão/Guitarra com múltiplas posições CAGED + Teclado + diminutos), **Alternância de Tema Claro/Escuro** em um clique, botão de ordenação **`SL`/`AZ`** no Painel Lateral e atualização do preset de Tema Claro.
 * **v3.3.0:** Adicionado o **Importador de PDF** (com seleção de páginas, prévia editável e modo slide único ou 1 página por slide), refatoração da **Barra Flutuante** com ajuste automático de DPI e correção da verificação automática de atualizações via API do GitHub.
