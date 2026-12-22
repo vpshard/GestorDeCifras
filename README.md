@@ -86,7 +86,6 @@ O suplemento verifica novas versões automaticamente na inicialização e pela t
 - **Temas Claro e Escuro independentes e personalizáveis:** edite e salve no próprio `.pptx` cores próprias para cada tema (`EscuroCor*` e `ClaroCor*`).
 - **Restauração por tema:** o botão **Restaurar Padrão** redefine apenas o tema em edição sem apagar a personalização do outro.
 - **Fluxo ágil de configuração:** botão **Salvar Padrão** mantém a janela aberta com feedback visual (`✓ Salvo!`) e novo botão **Aplicar em Todos os Slides** com cursor de espera (`WaitCursor`).
-- **Alternância rápida de contraste:** o botão **Tema Claro / Escuro** faz troca direta de cores em toda a apresentação sem reclassificar texto via Regex, preservando a performance.
 - **Persistência e segurança:** gravação segura via `CustomDocumentProperties` (`.Value`), detecção de alterações não salvas ao fechar a janela e aviso para salvar o arquivo `.pptx` em disco.
 - **Dicionário de acordes ampliado:** suporte à notação brasileira `A4`/`D4`/`E4` (`sus4`), `A2` (`sus2`) e `A9` aberto com 2 dedos na 2ª casa (`-1, 0, 2, 2, 0, 0`).
 
